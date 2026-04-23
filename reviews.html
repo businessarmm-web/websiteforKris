@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reviews | FitStrike Fitness</title>
+  <meta name="description" content="Client reviews and testimonials for FitStrike Fitness personal training.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="emergency-strip">Ready to train? Join FitStrike Fitness today.</div>
+    <div class="nav-shell">
+      <a class="brand" href="index.html"><span class="brand-mark">FitStrike Fitness</span><span class="brand-text"><span>Kris</span><span>Horwood</span><small>Trainer</small></span></a>
+      <nav class="main-nav" aria-label="Main navigation"><ul class="nav-list"><li><a class="nav-link" href="index.html">Home</a></li><li class="has-dropdown"><a class="dropdown-trigger" href="services.html" aria-expanded="false">Services</a><div class="services-dropdown" data-services-menu></div></li><li><a class="nav-link" href="our-works.html">Our Works</a></li><li><a class="nav-link" href="about.html">About</a></li><li><a class="nav-link active" href="reviews.html">Reviews</a></li><li><a class="nav-link" href="contact.html">Contact</a></li></ul></nav>
+      <div class="header-actions"><a class="btn call-btn" href="https://www.facebook.com/profile.php?id=61573974861378" target="_blank" rel="noopener">Facebook</a><button class="mobile-toggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button></div>
+    </div>
+  </header>
+  <main class="page-main">
+    <section class="page-hero"><div class="section-inner"><p class="eyebrow">Reviews</p><h1>See what FitStrike clients are saying.</h1><p class="lead">Real client feedback from people training with FitStrike Fitness.</p></div></section>
+    <section class="section client-reviews-band"><div class="section-inner"><div class="grid grid-3">
+      <article class="card review-card review-image-card"><img src="assets/review-1.PNG" alt="FitStrike Fitness client review 1"></article>
+      <article class="card review-card review-image-card"><img src="assets/review-2.PNG" alt="FitStrike Fitness client review 2"></article>
+      <article class="card review-card review-image-card"><img src="assets/review-3.PNG" alt="FitStrike Fitness client review 3"></article>
+      <article class="card review-card review-image-card"><img src="assets/review-4.PNG" alt="FitStrike Fitness client review 4"></article>
+      <article class="card review-card review-image-card"><img src="assets/review-5.PNG" alt="FitStrike Fitness client review 5"></article>
+    </div></div></section>
+    <section class="cta-band"><div class="section-inner split"><div><h2>Ready to start your own story?</h2><p>Tell Kris about your goal and FitStrike Fitness can help map your first step.</p></div><button class="btn btn-primary" type="button" data-open-quote>Join Now</button></div></section>
+  </main>
+  <footer class="site-footer"><div class="footer-inner"><span>&copy; <span data-year></span> FitStrike Fitness. All rights reserved.</span><a href="https://www.facebook.com/profile.php?id=61573974861378" target="_blank" rel="noopener">Facebook: FitStrike Fitness</a></div></footer>
+  <script src="services-data.js"></script><script>const menu=document.querySelector("[data-services-menu]");window.SERVICES.forEach(s=>menu&&menu.insertAdjacentHTML("beforeend",`<a href="services/${s.slug}.html">${s.title}</a>`));</script><script src="script.js"></script><script src="quote-form.js"></script>
+</body>
+</html>

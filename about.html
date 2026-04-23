@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About Kris Horwood | FitStrike Fitness</title>
+  <meta name="description" content="Meet Kris Horwood, ISSA qualified trainer and corrective exercise specialist at FitStrike Fitness.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="emergency-strip">Ready to train? Join FitStrike Fitness today.</div>
+    <div class="nav-shell">
+      <a class="brand" href="index.html"><span class="brand-mark">FitStrike Fitness</span><span class="brand-text"><span>Kris</span><span>Horwood</span><small>Trainer</small></span></a>
+      <nav class="main-nav" aria-label="Main navigation"><ul class="nav-list"><li><a class="nav-link" href="index.html">Home</a></li><li class="has-dropdown"><a class="dropdown-trigger" href="services.html" aria-expanded="false">Services</a><div class="services-dropdown" data-services-menu></div></li><li><a class="nav-link" href="our-works.html">Our Works</a></li><li><a class="nav-link active" href="about.html">About</a></li><li><a class="nav-link" href="reviews.html">Reviews</a></li><li><a class="nav-link" href="contact.html">Contact</a></li></ul></nav>
+      <div class="header-actions"><a class="btn call-btn" href="https://www.facebook.com/profile.php?id=61573974861378" target="_blank" rel="noopener">Facebook</a><button class="mobile-toggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button></div>
+    </div>
+  </header>
+  <main class="page-main">
+    <section class="page-hero"><div class="section-inner"><p class="eyebrow">About</p><h1>Meet Kris Horwood.</h1><p class="lead">Kris is the trainer behind FitStrike Fitness, bringing UK gym experience, ISSA credentials, and direct coaching to clients in the US.</p></div></section>
+    <section class="section"><div class="section-inner split"><div class="trainer-photo"><img src="assets/Kris.jpg" alt="Kris Horwood, FitStrike Fitness trainer"></div><div class="about-copy"><p class="eyebrow">FitStrike Fitness</p><h2>Experienced coaching with a practical plan.</h2><p>Kris has spent 15 years working in various gyms in the UK and now helps clients in the US build stronger, healthier lifestyles through personal training.</p><p>His coaching covers weight loss, boxing, fitness, recovery, and soccer performance with a focus on progress that feels clear and sustainable.</p><ul class="feature-list"><li>ISSA Qualified Fitness Trainer</li><li>ISSA Corrective Exercise Specialist</li><li>15 years of gym and coaching experience</li><li>Follow on Facebook: <a href="https://www.facebook.com/profile.php?id=61573974861378" target="_blank" rel="noopener">FitStrike Fitness</a></li></ul><div class="hero-actions"><button class="btn btn-primary" type="button" data-open-quote>Join Now</button><a class="btn btn-secondary" href="contact.html">Contact Kris</a></div></div></div></section>
+  </main>
+  <footer class="site-footer"><div class="footer-inner"><span>&copy; <span data-year></span> FitStrike Fitness. All rights reserved.</span><a href="https://www.facebook.com/profile.php?id=61573974861378" target="_blank" rel="noopener">Facebook: FitStrike Fitness</a></div></footer>
+  <script src="services-data.js"></script><script>const menu=document.querySelector("[data-services-menu]");window.SERVICES.forEach(s=>menu&&menu.insertAdjacentHTML("beforeend",`<a href="services/${s.slug}.html">${s.title}</a>`));</script><script src="script.js"></script><script src="quote-form.js"></script>
+</body>
+</html>

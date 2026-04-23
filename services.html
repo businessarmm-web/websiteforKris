@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Training Programs | FitStrike Fitness</title>
+  <meta name="description" content="FitStrike Fitness programs for weight loss, boxing, fitness, recovery, and soccer performance with Kris Horwood.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="emergency-strip">Ready to train? Join FitStrike Fitness today.</div>
+    <div class="nav-shell">
+      <a class="brand" href="index.html" aria-label="FitStrike Fitness home"><span class="brand-mark">FitStrike Fitness</span><span class="brand-text"><span>Kris</span><span>Horwood</span><small>Trainer</small></span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li class="has-dropdown"><a class="dropdown-trigger active" href="services.html" aria-expanded="false">Services</a><div class="services-dropdown" data-services-menu></div></li>
+          <li><a class="nav-link" href="our-works.html">Our Works</a></li>
+          <li><a class="nav-link" href="about.html">About</a></li>
+          <li><a class="nav-link" href="reviews.html">Reviews</a></li>
+          <li><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions"><a class="btn call-btn" href="https://www.facebook.com/profile.php?id=61573974861378" target="_blank" rel="noopener">Facebook</a><button class="mobile-toggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button></div>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <section class="page-hero">
+      <div class="section-inner">
+        <p class="eyebrow">Training Programs</p>
+        <h1>Personal coaching for your next fitness goal.</h1>
+        <p class="lead">Choose a FitStrike Fitness program, then start with a simple consultation so Kris can understand your goal and current level.</p>
+        <div class="hero-actions"><button class="btn btn-primary" type="button" data-open-quote>Join Now</button></div>
+      </div>
+    </section>
+    <section class="section">
+      <div class="section-inner">
+        <div class="grid grid-3" data-services-grid></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="footer-inner"><span>&copy; <span data-year></span> FitStrike Fitness. All rights reserved.</span><a href="https://www.facebook.com/profile.php?id=61573974861378" target="_blank" rel="noopener">Facebook: FitStrike Fitness</a></div></footer>
+  <script src="services-data.js"></script>
+  <script>
+    const menu = document.querySelector("[data-services-menu]");
+    const grid = document.querySelector("[data-services-grid]");
+    window.SERVICES.forEach((service) => {
+      if (menu) menu.insertAdjacentHTML("beforeend", `<a href="services/${service.slug}.html">${service.title}</a>`);
+      if (grid) grid.insertAdjacentHTML("beforeend", `<article class="card card-accent service-card service-preview-card"><div class="service-card-image"><img src="${service.image}" alt="${service.title} training at FitStrike Fitness"></div><div class="service-card-body"><p class="eyebrow">${service.category}</p><h3>${service.title}</h3><p>${service.summary}</p><a class="card-link" href="services/${service.slug}.html">Read more</a></div></article>`);
+    });
+  </script>
+  <script src="script.js"></script>
+  <script src="quote-form.js"></script>
+</body>
+</html>
